@@ -1,250 +1,69 @@
 <div align="center">
 
-# 👋 Hi, I'm Agus Subekti
+  <!-- Banner Header Futuristic 3D -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=280&section=header&text=AGUS%20SUBEKTI&fontSize=65&fontColor=ffffff&animation=twinkling&desc=Full%20Stack%20Developer%20%7C%20Backend%20Engineer%20%7C%20AI%20Enthusiast&descSize=20&descAlignY=68" width="100%" alt="Header Banner"/>
 
-### Software Engineering Student • Full Stack Developer • Backend Engineer • AI Enthusiast
+  <!-- Typing Effect Animation -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&height=50&lines=Software+Engineering+Student+at+ITERA;Building+Scalable+%26+Clean+Architecture;AI-Powered+Applications+Developer;Cybersecurity+Community+Founder" alt="Typing SVG" />
+  </a>
 
-*"Building software that solves real-world problems with scalable architecture and clean code."*
+  <br/>
 
-<p>
-  <a href="https://www.linkedin.com/in/agus-subekti-510724331">
-    <img src="https://img.shields.io/badge/LinkedIn-Agus%20Subekti-0A66C2?style=for-the-badge&logo=linkedin">
+  <!-- Social Badges with Neon Glow Style -->
+  <a href="https://www.linkedin.com/in/agus-subekti-510724331" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&color=0A66C2" alt="LinkedIn"/>
   </a>
   <a href="mailto:agussubekti644@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="https://portfolio-umber-seven-10.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel">
+  <a href="https://portfolio-umber-seven-10.vercel.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="Portfolio"/>
   </a>
-</p>
 
 </div>
 
----
-
-# 🚀 About Me
-
-🎓 Informatics Engineering Student at **Institut Teknologi Sumatera (ITERA)**
-
-💻 Interested in
-
-- Full Stack Development
-- Backend Engineering
-- Artificial Intelligence
-- Cloud Computing
-- Software Architecture
-
-🌱 Currently improving my skills in
-
-- System Design
-- Clean Architecture
-- REST API Development
-- Cloud Deployment
-- Machine Learning Integration
-
-🤝 I am open to
-
-- Internship Opportunities
-- Open Source Collaboration
-- Software Engineering Projects
+<br/>
 
 ---
 
-# 🛠 Tech Stack
+# ⚡ About Me
 
-## Programming Languages
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=js,php,python,java"/>
-
-</p>
-
-## Frontend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite"/>
-
-</p>
-
-## Backend
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,laravel"/>
-
-</p>
-
-## Database
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql"/>
-
-</p>
-
-## Tools & Cloud
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode"/>
-
-</p>
+<table border="0">
+  <tr>
+    <td width="60%" valign="top">
+      <p>🎓 <strong>Informatics Engineering Student</strong> at <strong>Institut Teknologi Sumatera (ITERA)</strong>.</p>
+      <p>💡 Passionate about architectural integrity, scalable systems, and integrating Machine Learning into modern web workflows.</p>
+      <br/>
+      <p>🎯 <strong>Current Focus:</strong></p>
+      <ul>
+        <li>🏗️ System Design & Clean Architecture</li>
+        <li>⚡ High-Performance RESTful API Development</li>
+        <li>☁️ Cloud Deployment & DevOps Basics</li>
+        <li>🤖 Practical AI/ML Integration</li>
+      </ul>
+      <br/>
+      <p>🤝 <strong>Open For:</strong> Internships, Open Source Collaboration, & High-Impact Projects.</p>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <!-- 3D Developer Animation GIF -->
+      <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="100%" alt="Developer 3D Animation" style="border-radius: 12px;"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
-# 💼 Experience
-
-### 👨‍🏫 Laboratory Teaching Assistant
-
-Assistant for **Introduction to Computer and Software Laboratory**.
-
-- Assisted students during laboratory sessions
-- Guided programming practices
-- Evaluated assignments and practical exams
-
----
-
-### 👥 Founder — Raven Unity
-
-Cybersecurity community focused on
-
-- Digital Security Awareness
-- Learning Resources
-- Collaborative Projects
-
----
-
-### 💻 Dicoding Full Stack Developer Cohort
-
-Focused on
-
-- React
-- Node.js
-- Express
-- PostgreSQL
-- Cloud Deployment
-- RESTful API
-
----
-
-# 🌟 Featured Projects
-
-## 🍱 SisaBisa
-
-AI-powered food waste management platform.
-
-**Features**
-
-- AI Recipe Recommendation
-- Ingredient Management
-- Expiration Reminder
-- Smart Recommendation
-
-**Tech**
-
-React • Express • PostgreSQL • Machine Learning
-
-🔗 https://sisabisa.vercel.app
-
----
-
-## 🍽 OrderQ
-
-Restaurant ordering and queue management system.
-
-**Features**
-
-- QR Ordering
-- Dashboard
-- Inventory
-- Order Management
-
-**Tech**
-
-Laravel • PostgreSQL • Tailwind CSS
-
----
-
-## 🧹 CleanArea
-
-Business profile and management website.
-
-**Tech**
-
-Laravel • PostgreSQL
-
----
-
-## 🤖 Product Review Analyzer
-
-Machine Learning application for sentiment analysis.
-
-**Tech**
-
-Python • NLP • Machine Learning
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sosokhitam&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sosokhitam&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=sosokhitam&theme=github-dark&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sosokhitam&theme=github-compact"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sosokhitam&theme=algolia&no-frame=true&row=1&column=6"/>
-
-</p>
-
----
-
-# 📫 Let's Connect
-
-📧 **Email**
-
-agussubekti644@gmail.com
-
-💼 **LinkedIn**
-
-https://www.linkedin.com/in/agus-subekti-510724331
-
-🌐 **Portfolio**
-
-https://portfolio-umber-seven-10.vercel.app
-
----
+# 🛠️ Tech Stack & Ecosystem
 
 <div align="center">
 
-### Thanks for visiting my profile! 🚀
-
-*"Keep learning, keep building, and never stop improving."*
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=js,ts,python,php,java,cpp" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite,bootstrap" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,laravel" /> |
+| **Database** | <img src="https://skillicons.dev/icons?i=postgres,mysql" /> |
+| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,vercel" /> |
 
 </div>
