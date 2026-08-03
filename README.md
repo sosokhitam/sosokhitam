@@ -1,24 +1,24 @@
 <div align="center">
 
-  <!-- Banner Header Futuristic 3D -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=280&section=header&text=AGUS%20SUBEKTI&fontSize=65&fontColor=ffffff&animation=twinkling&desc=Full%20Stack%20Developer%20%7C%20Backend%20Engineer%20%7C%20AI%20Enthusiast&descSize=20&descAlignY=68" width="100%" alt="Header Banner"/>
+  <!-- Header Banner Dark with Gold & Emerald Wave -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=280&section=header&text=AGUS%20SUBEKTI&fontSize=65&fontColor=D4AF37&animation=twinkling&desc=Full%20Stack%20Developer%20%7C%20Backend%20Engineer%20%7C%20AI%20Enthusiast&descSize=20&descAlignY=68&descColor=2EA043" width="100%" alt="Header Banner"/>
 
-  <!-- Typing Effect Animation -->
+  <!-- Typing Effect Animation with Emerald & Gold colors -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F0FF&center=true&vCenter=true&width=600&height=50&lines=Software+Engineering+Student+at+ITERA;Building+Scalable+%26+Clean+Architecture;AI-Powered+Applications+Developer;Cybersecurity+Community+Founder" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=D4AF37&center=true&vCenter=true&width=600&height=50&lines=Software+Engineering+Student+at+ITERA;Building+Scalable+%26+Clean+Architecture;AI-Powered+Applications+Developer;Cybersecurity+Community+Founder" alt="Typing SVG" />
   </a>
 
   <br/>
 
-  <!-- Social Badges with Neon Glow Style -->
+  <!-- Social Badges with Gold/Dark Style -->
   <a href="https://www.linkedin.com/in/agus-subekti-510724331" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&color=0A66C2" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=D4AF37&borderColor=2EA043" alt="LinkedIn"/>
   </a>
   <a href="mailto:agussubekti644@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=2EA043" alt="Email"/>
   </a>
   <a href="https://portfolio-umber-seven-10.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00F0FF" alt="Portfolio"/>
+    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=D4AF37" alt="Portfolio"/>
   </a>
 
 </div>
@@ -27,7 +27,7 @@
 
 ---
 
-# ⚡ About Me
+# 👑 About Me
 
 <table border="0">
   <tr>
@@ -46,8 +46,8 @@
       <p>🤝 <strong>Open For:</strong> Internships, Open Source Collaboration, & High-Impact Projects.</p>
     </td>
     <td width="40%" align="center" valign="middle">
-      <!-- 3D Developer Animation GIF -->
-      <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="100%" alt="Developer 3D Animation" style="border-radius: 12px;"/>
+      <!-- 3D Developer Dark Animation -->
+      <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" width="100%" alt="Developer 3D Animation" style="border-radius: 12px; filter: contrast(110%) brightness(90%);"/>
     </td>
   </tr>
 </table>
@@ -60,10 +60,27 @@
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=js,ts,python,php,java,cpp" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite,bootstrap" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,laravel" /> |
-| **Database** | <img src="https://skillicons.dev/icons?i=postgres,mysql" /> |
-| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,vercel" /> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=js,ts,python,php,java,cpp&theme=dark" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite,bootstrap&theme=dark" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,laravel&theme=dark" /> |
+| **Database** | <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" /> |
+| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,aws,postman,vscode,vercel&theme=dark" /> |
 
 </div>
+
+---
+
+# 💼 Experience & Leadership
+
+```yaml
+- Position: Laboratory Teaching Assistant
+  Organization: Introduction to Computer & Software Lab (ITERA)
+  Impact: Guided 100+ students in programming fundamentals, evaluated code quality, & conducted practical exams.
+
+- Position: Founder
+  Community: Raven Unity
+  Focus: Cybersecurity awareness, digital privacy, CTF resources, and peer-to-peer technical mentorship.
+
+- Program: Full Stack Developer Cohort
+  Provider: Dicoding Indonesia
+  Skills: React, Node.js, Express, PostgreSQL, Cloud Deployment, Security, REST API.
